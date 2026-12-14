@@ -1,5 +1,7 @@
 
 using Scalar.AspNetCore;
+using SendMailAPI.Services;
+using SendMailAPI.Services.Interfaces;
 
 namespace SendMailAPI
 {
@@ -16,6 +18,8 @@ namespace SendMailAPI
             builder.Services.AddOpenApi();
 
             var app = builder.Build();
+
+            builder.Services.AddScoped<ISendMail, Send>();
 
             // Configure the HTTP request pipeline.
             if (app.Environment.IsDevelopment())
