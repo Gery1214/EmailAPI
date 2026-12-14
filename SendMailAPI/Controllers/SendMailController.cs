@@ -21,7 +21,7 @@ namespace SendMailAPI.Controllers
         { 
             send.SendMail(sendMailDTO);
 
-            return StatusCode(201, new { message = "Sikeres küldés"});
+            StatusCode(201, new { message = "Sikeres küldés"});
         }
     }
 }

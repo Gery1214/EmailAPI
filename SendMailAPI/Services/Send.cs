@@ -17,6 +17,11 @@ namespace SendMailAPI.Services
             _configuration = configuration;
         }
 
+        public async Task<object> SaveEmail(SendMailDTO sendMailDTO)
+        {
+            throw new NotImplementedException();
+        }
+
         public void SendMail(SendMailDTO sendMailDTO)
         {
             var email = new MimeMessage();
